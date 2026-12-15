@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class spike : MonoBehaviour
 {
-    // Position de départ du joueur
+    // Position de depart du joueur
     private Vector3 spawnPosition;
 
     void Start()
@@ -20,7 +20,7 @@ public class spike : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            // Téléportation au point de départ
+            // Teleportation au point de depart
             collision.transform.position = spawnPosition;
 
             // Annulation de la vitesse
