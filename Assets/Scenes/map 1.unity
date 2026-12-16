@@ -7381,6 +7381,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4860982665505790695, guid: ff4687b791bba412cb8bcd8bc8a7d0f5, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 6200000, guid: 0adfc6e9d743f44dcbdb2b8f25f26e30, type: 2}
+    - target: {fileID: 4860982665505790695, guid: ff4687b791bba412cb8bcd8bc8a7d0f5, type: 3}
       propertyPath: m_Constraints
       value: 4
       objectReference: {fileID: 0}
