@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 204872039318838334}
+  - component: {fileID: -5272054514730956043}
   m_Layer: 0
   m_Name: SceneManager
   m_TagString: Untagged
@@ -31,3 +32,17 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-5272054514730956043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4319009449591348506}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad916bfa11af542b38ddc7e27aa01b00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::scenemanager
+  downloadtouch: 0
+  level: {fileID: 0}
