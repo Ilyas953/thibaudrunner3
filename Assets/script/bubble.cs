@@ -10,4 +10,4 @@ public class Boule : MonoBehaviour
             Destroy(gameObject); // la boule disparaît
         }
     }
-}
+} 
