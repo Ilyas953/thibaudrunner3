@@ -11,7 +11,7 @@ public class scenemanager : MonoBehaviour
 
     public void LaunchGame()
     {
-        SceneManager.LoadScene("Ilyascene");
+        SceneManager.LoadScene("map 1");
         print("Game launched");
     }
 

@@ -14,5 +14,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ilyascene.unity
     guid: 2296ad251f6924ac9bed9c07e90dc635
+  - enabled: 1
+    path: Assets/Scenes/map 1.unity
+    guid: 1b64c2278119844f99a2bfc5f5d7c912
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
