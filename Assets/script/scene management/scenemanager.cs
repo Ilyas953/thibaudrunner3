@@ -1,12 +1,97 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
+
+
 
 public class scenemanager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public float downloadtouch = 0f;
+
+    
+    public GameObject level;
+    public bool appearance = false;
+
+
+
+    public void DownLoadHit()
+    {
+        if (downloadtouch < 3)
+        {
+            downloadtouch++;
+           
+        }
+        if (downloadtouch == 3)
+        {
+            LevelAppearance(true);
+            downloadtouch++;
+        }
+    }
+
+
+    public void LevelAppearance(bool appear) {
+        StartCoroutine(Fondue(appear));}
+     public IEnumerator Fondue(bool appear)
+    {   
+        
+         float duration = 1.5f;
+          SpriteRenderer[] sprites;
+         sprites = level.GetComponentsInChildren<SpriteRenderer>();
+    
+         foreach (SpriteRenderer sprite in sprites)
+         {
+             Color color = sprite.color;
+             color.a = 1f;
+             sprite.color = color;
+         }
+
+       
+        
+         if (appear) {
+
+            float alpha = 0f;
+            appearance = true;
+            while (alpha < 1f) {
+                alpha += Time.deltaTime / duration;
+                changeralpha(alpha);
+                yield return null;
+            }
+            
+               
+         }
+
+
+        
+         if (!appear) {
+             foreach(SpriteRenderer sprite in sprites)
+         {
+             Color color = sprite.color;
+             color.a = 0f;
+             sprite.color = color;
+         }
+         }
+        
+        void changeralpha(float a) {
+            foreach(SpriteRenderer sprite in sprites)
+         {
+             Color color = sprite.color;
+             color.a = a;
+             sprite.color = color;
+         }
+        }
+            
+        
+      
+    } 
+        
+        
+      
+    
+
     void Start()
     {
-        
+        LevelAppearance(false);
+        downloadtouch = 0f;
     }
 
     public void LaunchGame()
@@ -14,6 +99,10 @@ public class scenemanager : MonoBehaviour
         SceneManager.LoadScene("map 1");
         print("Game launched");
     }
+
+   
+
+
 
     // Update is called once per frame
     void Update()
