@@ -4379,7 +4379,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d4e33b9edbf134d9e86f529936b17819, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSounds
-  jumpSound: {fileID: 8300000, guid: 655b9553661df4fbc9659e1599cebfca, type: 3}
+  jumpSound: {fileID: 8300000, guid: 409958de986d9490192beb00c89a5748, type: 3}
   pickupSound: {fileID: 8300000, guid: aa3c9a577f41b4039bb79985db528ed2, type: 3}
   pickupTag: Pickup
 --- !u!1001 &1972661138
