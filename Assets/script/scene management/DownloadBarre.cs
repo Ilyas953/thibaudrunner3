@@ -42,6 +42,13 @@ public class DownloadBarre : MonoBehaviour
         barreposition = GetComponent<RectTransform>();
         actualx = barreposition.anchoredPosition.x;
         actualy = barreposition.anchoredPosition.y;
+        if (scenemanager.introFaite)
+        {
+            barreposition.anchoredPosition = new Vector2(targetpositionx, targetpositiony);
+        }
+
+            
+        
     }
 
     // Update is called once per frame

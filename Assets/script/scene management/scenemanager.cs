@@ -7,8 +7,13 @@ using System.Collections;
 public class scenemanager : MonoBehaviour
 {
     public float downloadtouch = 0f;
+    public static bool introFaite = false;
 
-    
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+static void RemiseAZero2()
+{
+    introFaite = false;
+}
     public GameObject level;
     public bool appearance = false;
 
@@ -16,7 +21,7 @@ public class scenemanager : MonoBehaviour
 
     public void DownLoadHit()
     {
-        if (downloadtouch < 3)
+        if (downloadtouch < 3 && !introFaite)
         {
             downloadtouch++;
            
@@ -24,6 +29,7 @@ public class scenemanager : MonoBehaviour
         if (downloadtouch == 3)
         {
             LevelAppearance(true);
+            introFaite = true;
             downloadtouch++;
         }
     }
@@ -62,7 +68,7 @@ public class scenemanager : MonoBehaviour
 
 
         
-         if (!appear) {
+         if (!appear && !introFaite) {
              foreach(SpriteRenderer sprite in sprites)
          {
              Color color = sprite.color;
@@ -92,12 +98,17 @@ public class scenemanager : MonoBehaviour
     {
         LevelAppearance(false);
         downloadtouch = 0f;
+        if (introFaite)
+        {
+            
+        }
     }
 
     public void LaunchGame()
     {
         SceneManager.LoadScene("map 1");
         print("Game launched");
+        
     }
 
    

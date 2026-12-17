@@ -68,6 +68,14 @@ public class movements : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         rb.freezeRotation = true;
+        string nom = Sortie.arriveParLaFin ? "spawnfin" : "spawndebut";
+    GameObject spawn = GameObject.Find(nom);
+Debug.Log("Spawn cherché : " + nom + " | trouvé : " + (spawn != null));
+if (spawn != null)
+{
+    rb.position = spawn.transform.position;
+    transform.position = spawn.transform.position;
+}
     }
 
     // Update is called once per frame

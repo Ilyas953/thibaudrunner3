@@ -1,0 +1,1134 @@
+fileFormatVersion: 2
+guid: bd6577d6831ce459383b0d5dbe2df238
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4382446258138706446
+    second: Plateforme rocheuse pixel art moussue_0
+  - first:
+      213: 6760581153867459150
+    second: Plateforme rocheuse pixel art moussue_1
+  - first:
+      213: 8372892488066166813
+    second: Plateforme rocheuse pixel art moussue_2
+  - first:
+      213: -116109559562501710
+    second: Plateforme rocheuse pixel art moussue_3
+  - first:
+      213: -3221612791840892590
+    second: Plateforme rocheuse pixel art moussue_4
+  - first:
+      213: 8863287911398294923
+    second: Plateforme rocheuse pixel art moussue_5
+  - first:
+      213: -3904051744243122846
+    second: Plateforme rocheuse pixel art moussue_6
+  - first:
+      213: 3391568245585525046
+    second: Plateforme rocheuse pixel art moussue_7
+  - first:
+      213: 4778988971610562210
+    second: Plateforme rocheuse pixel art moussue_8
+  - first:
+      213: 5423883967503964559
+    second: Plateforme rocheuse pixel art moussue_9
+  - first:
+      213: -3353378629202782184
+    second: Plateforme rocheuse pixel art moussue_10
+  - first:
+      213: 8684413531617316443
+    second: Plateforme rocheuse pixel art moussue_11
+  - first:
+      213: 952594383220078611
+    second: Plateforme rocheuse pixel art moussue_12
+  - first:
+      213: 5401789034892113889
+    second: Plateforme rocheuse pixel art moussue_13
+  - first:
+      213: 2779596996527073009
+    second: Plateforme rocheuse pixel art moussue_14
+  - first:
+      213: -2249221617243295927
+    second: Plateforme rocheuse pixel art moussue_15
+  - first:
+      213: -3862108223862833545
+    second: Plateforme rocheuse pixel art moussue_16
+  - first:
+      213: -7657359567911411098
+    second: Plateforme rocheuse pixel art moussue_17
+  - first:
+      213: -8110107697499436870
+    second: Plateforme rocheuse pixel art moussue_18
+  - first:
+      213: 5041314996277549196
+    second: Plateforme rocheuse pixel art moussue_19
+  - first:
+      213: 6259796377116777283
+    second: Plateforme rocheuse pixel art moussue_20
+  - first:
+      213: 2544072699256373618
+    second: Plateforme rocheuse pixel art moussue_21
+  - first:
+      213: 286619501324909181
+    second: Plateforme rocheuse pixel art moussue_22
+  - first:
+      213: 2601283015293682639
+    second: Plateforme rocheuse pixel art moussue_23
+  - first:
+      213: -2019099656592458990
+    second: Plateforme rocheuse pixel art moussue_24
+  - first:
+      213: 8432035509346378468
+    second: Plateforme rocheuse pixel art moussue_25
+  - first:
+      213: -6855754802867329087
+    second: Plateforme rocheuse pixel art moussue_26
+  - first:
+      213: 6878554207572244198
+    second: Plateforme rocheuse pixel art moussue_27
+  - first:
+      213: 1331546702914646812
+    second: Plateforme rocheuse pixel art moussue_28
+  - first:
+      213: -1795649292918928330
+    second: Plateforme rocheuse pixel art moussue_29
+  - first:
+      213: 5278095703596008206
+    second: Plateforme rocheuse pixel art moussue_30
+  - first:
+      213: 86710914509632552
+    second: Plateforme rocheuse pixel art moussue_31
+  - first:
+      213: 3470717184383733059
+    second: Plateforme rocheuse pixel art moussue_32
+  - first:
+      213: 7493905374644539597
+    second: Plateforme rocheuse pixel art moussue_33
+  - first:
+      213: -6806663636820063193
+    second: Plateforme rocheuse pixel art moussue_34
+  - first:
+      213: -1553948248529850849
+    second: Plateforme rocheuse pixel art moussue_35
+  - first:
+      213: -2641134728711954722
+    second: Plateforme rocheuse pixel art moussue_36
+  - first:
+      213: -41410404466556022
+    second: Plateforme rocheuse pixel art moussue_37
+  - first:
+      213: 2597394356438589959
+    second: Plateforme rocheuse pixel art moussue_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 640
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_0
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 737
+        width: 169
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd0760f85c6e23c0800000000000000
+      internalID: -4382446258138706446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_1
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 692
+        width: 136
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a68778db862dd50800000000000000
+      internalID: 6760581153867459150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_2
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 759
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1078bd3b5d723470800000000000000
+      internalID: 8372892488066166813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_3
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 678
+        width: 149
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1004388fe736ef0800000000000000
+      internalID: -116109559562501710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_4
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 749
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25918721c388a43d0800000000000000
+      internalID: -3221612791840892590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_5
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 735
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85c8ec4569b00b70800000000000000
+      internalID: 8863287911398294923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_6
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 729
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26df4a78f9502d9c0800000000000000
+      internalID: -3904051744243122846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_7
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 743
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639be9d9955411f20800000000000000
+      internalID: 3391568245585525046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_8
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 757
+        width: 59
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae5b564621625240800000000000000
+      internalID: 4778988971610562210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_9
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 711
+        width: 90
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8992024bb1854b40800000000000000
+      internalID: 5423883967503964559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_10
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 731
+        width: 140
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8185bf857e76671d0800000000000000
+      internalID: -3353378629202782184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_11
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 41
+        width: 1366
+        height: 594
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 65, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e45a2581c358870800000000000000
+      internalID: 8684413531617316443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_12
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 555
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3187dd26b8b483d00800000000000000
+      internalID: 952594383220078611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_13
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 295
+        width: 57
+        height: 219
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e73850e18207fa40800000000000000
+      internalID: 5401789034892113889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_14
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 263
+        width: 128
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f62dbccdbc139620800000000000000
+      internalID: 2779596996527073009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_15
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 491
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f65132bd829c0e0800000000000000
+      internalID: -2249221617243295927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_16
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 182
+        width: 25
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e7a806809076ac0800000000000000
+      internalID: -3862108223862833545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_17
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 128
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662a33d1b089bb590800000000000000
+      internalID: -7657359567911411098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_18
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 134
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab88260b40c137f80800000000000000
+      internalID: -8110107697499436870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_19
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 112
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8819f1774956f540800000000000000
+      internalID: 5041314996277549196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_20
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 114
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b9250a3a34fd650800000000000000
+      internalID: 6259796377116777283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_21
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 110
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27102f114ac5e4320800000000000000
+      internalID: 2544072699256373618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_22
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 96
+        width: 50
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7abb2afae64af300800000000000000
+      internalID: 286619501324909181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_23
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 96
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc346d6ce1d991420800000000000000
+      internalID: 2601283015293682639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_24
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 97
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b71ba5f87baf3e0800000000000000
+      internalID: -2019099656592458990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_25
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 96
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e22214fe9b940570800000000000000
+      internalID: 8432035509346378468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_26
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 96
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c72ae384577bd0a0800000000000000
+      internalID: -6855754802867329087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_27
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 96
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6bc9e8b98857f50800000000000000
+      internalID: 6878554207572244198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_28
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 78
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13f115ebaa9a7210800000000000000
+      internalID: 1331546702914646812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_29
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 96
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cc26a5b729417e0800000000000000
+      internalID: -1795649292918928330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_30
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 97
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e030b5fe3109f3940800000000000000
+      internalID: 5278095703596008206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_31
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 103
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824fe790e1f043100800000000000000
+      internalID: 86710914509632552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_32
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 82
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d490bf3e67a2030800000000000000
+      internalID: 3470717184383733059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_33
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0141cdb33bff760800000000000000
+      internalID: 7493905374644539597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_34
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 65
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c85cd4c7fd981a0800000000000000
+      internalID: -6806663636820063193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_35
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 65
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ea9071d444f6ae0800000000000000
+      internalID: -1553948248529850849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_36
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 71
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede1d2325fdc85bd0800000000000000
+      internalID: -2641134728711954722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_37
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 73
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8304cfd471ec6ff0800000000000000
+      internalID: -41410404466556022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plateforme rocheuse pixel art moussue_38
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7026025d76ccb0420800000000000000
+      internalID: 2597394356438589959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b19736abadbd6417d918dd811ba60ad7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Plateforme rocheuse pixel art moussue_0: -4382446258138706446
+      Plateforme rocheuse pixel art moussue_1: 6760581153867459150
+      Plateforme rocheuse pixel art moussue_10: -3353378629202782184
+      Plateforme rocheuse pixel art moussue_11: 8684413531617316443
+      Plateforme rocheuse pixel art moussue_12: 952594383220078611
+      Plateforme rocheuse pixel art moussue_13: 5401789034892113889
+      Plateforme rocheuse pixel art moussue_14: 2779596996527073009
+      Plateforme rocheuse pixel art moussue_15: -2249221617243295927
+      Plateforme rocheuse pixel art moussue_16: -3862108223862833545
+      Plateforme rocheuse pixel art moussue_17: -7657359567911411098
+      Plateforme rocheuse pixel art moussue_18: -8110107697499436870
+      Plateforme rocheuse pixel art moussue_19: 5041314996277549196
+      Plateforme rocheuse pixel art moussue_2: 8372892488066166813
+      Plateforme rocheuse pixel art moussue_20: 6259796377116777283
+      Plateforme rocheuse pixel art moussue_21: 2544072699256373618
+      Plateforme rocheuse pixel art moussue_22: 286619501324909181
+      Plateforme rocheuse pixel art moussue_23: 2601283015293682639
+      Plateforme rocheuse pixel art moussue_24: -2019099656592458990
+      Plateforme rocheuse pixel art moussue_25: 8432035509346378468
+      Plateforme rocheuse pixel art moussue_26: -6855754802867329087
+      Plateforme rocheuse pixel art moussue_27: 6878554207572244198
+      Plateforme rocheuse pixel art moussue_28: 1331546702914646812
+      Plateforme rocheuse pixel art moussue_29: -1795649292918928330
+      Plateforme rocheuse pixel art moussue_3: -116109559562501710
+      Plateforme rocheuse pixel art moussue_30: 5278095703596008206
+      Plateforme rocheuse pixel art moussue_31: 86710914509632552
+      Plateforme rocheuse pixel art moussue_32: 3470717184383733059
+      Plateforme rocheuse pixel art moussue_33: 7493905374644539597
+      Plateforme rocheuse pixel art moussue_34: -6806663636820063193
+      Plateforme rocheuse pixel art moussue_35: -1553948248529850849
+      Plateforme rocheuse pixel art moussue_36: -2641134728711954722
+      Plateforme rocheuse pixel art moussue_37: -41410404466556022
+      Plateforme rocheuse pixel art moussue_38: 2597394356438589959
+      Plateforme rocheuse pixel art moussue_4: -3221612791840892590
+      Plateforme rocheuse pixel art moussue_5: 8863287911398294923
+      Plateforme rocheuse pixel art moussue_6: -3904051744243122846
+      Plateforme rocheuse pixel art moussue_7: 3391568245585525046
+      Plateforme rocheuse pixel art moussue_8: 4778988971610562210
+      Plateforme rocheuse pixel art moussue_9: 5423883967503964559
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
