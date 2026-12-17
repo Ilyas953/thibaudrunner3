@@ -9,7 +9,7 @@ public class DownloadBarre : MonoBehaviour
     [SerializeField] public scenemanager scenemanager;
     
     private float duration = 1.5f;
-    private RectTransform barreposition;
+    public RectTransform barreposition;
     public float targetpositionx = -675;
     public float targetpositiony = 437;
     private float actualx;

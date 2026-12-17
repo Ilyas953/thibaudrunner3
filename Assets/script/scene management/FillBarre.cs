@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class FillBarre : MonoBehaviour
 {
@@ -8,8 +9,8 @@ public class FillBarre : MonoBehaviour
     [SerializeField] private float completionDuration;
     public Image remplissage;
     private float CoinValue = 1f / 9f; // car 9 etoiles a avoir
-    static float completionTarget = 0f;
-    static float completion = 0f;
+    static public float completionTarget = 0f;
+    static public float completion = 0f;
 [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
 static void RemiseAZero()
 {
@@ -39,6 +40,10 @@ static void RemiseAZero()
             }
             completion = completionTarget;
             remplissage.fillAmount = completion;
+            if (completion == 1)
+        {
+            SceneManager.LoadScene("victory");
+        }
                
          }
     

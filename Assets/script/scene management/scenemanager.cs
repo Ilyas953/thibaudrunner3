@@ -6,7 +6,7 @@ using System.Collections;
 
 public class scenemanager : MonoBehaviour
 {
-    public float downloadtouch = 0f;
+    public static float downloadtouch = 0f;
     public static bool introFaite = false;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -36,14 +36,24 @@ static void RemiseAZero2()
 
 
     public void LevelAppearance(bool appear) {
+        if (level == null )
+        {
+           return;
+        }
         StartCoroutine(Fondue(appear));}
      public IEnumerator Fondue(bool appear)
     {   
-        
+        if (level == null)
+        {
+            yield break;
+        }
          float duration = 1.5f;
+         
           SpriteRenderer[] sprites;
-         sprites = level.GetComponentsInChildren<SpriteRenderer>();
-    
+         if (level == null) {
+            yield break;
+         }
+        sprites = level.GetComponentsInChildren<SpriteRenderer>();
          foreach (SpriteRenderer sprite in sprites)
          {
              Color color = sprite.color;
