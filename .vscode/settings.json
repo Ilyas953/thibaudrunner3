@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "thibaudrunner3.slnx"
+    "dotnet.defaultSolution": "luckylanding.slnx"
 }
