@@ -384,7 +384,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4371137974204834470, guid: 2b1a215a57c0547f68408229effc682a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1701134499}
   m_SourcePrefab: {fileID: 100100000, guid: 2b1a215a57c0547f68408229effc682a, type: 3}
 --- !u!1001 &190760423
 PrefabInstance:
@@ -1560,6 +1563,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8151866264671435245, guid: ff4687b791bba412cb8bcd8bc8a7d0f5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1968031328}
+    - targetCorrespondingSourceObject: {fileID: 8151866264671435245, guid: ff4687b791bba412cb8bcd8bc8a7d0f5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1968031333}
   m_SourcePrefab: {fileID: 100100000, guid: ff4687b791bba412cb8bcd8bc8a7d0f5, type: 3}
 --- !u!1001 &600414069
 PrefabInstance:
@@ -3370,6 +3376,26 @@ Transform:
   - {fileID: 1490225109}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1701134494 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4371137974204834470, guid: 2b1a215a57c0547f68408229effc682a, type: 3}
+  m_PrefabInstance: {fileID: 174653009}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1701134499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1701134494}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 094b625c0e1344d1cbfde93e5b39f72c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
+  player: {fileID: 1968031321}
+  smoothSpeed: 5
+  offset: {x: 0, y: 0, z: -10}
 --- !u!1001 &1745718242
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3994,6 +4020,18 @@ MonoBehaviour:
   jumpSound: {fileID: 8300000, guid: 409958de986d9490192beb00c89a5748, type: 3}
   pickupSound: {fileID: 8300000, guid: aa3c9a577f41b4039bb79985db528ed2, type: 3}
   pickupTag: Pickup
+--- !u!114 &1968031333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1804609762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beaa1a318b8bc48cb9b780777ebe8fc2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Boule
 --- !u!1001 &1972661138
 PrefabInstance:
   m_ObjectHideFlags: 0

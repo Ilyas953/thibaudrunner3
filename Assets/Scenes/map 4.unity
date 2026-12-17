@@ -1432,7 +1432,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4371137974204834470, guid: 2b1a215a57c0547f68408229effc682a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1250352692}
   m_SourcePrefab: {fileID: 100100000, guid: 2b1a215a57c0547f68408229effc682a, type: 3}
 --- !u!1001 &467526989
 PrefabInstance:
@@ -3276,6 +3279,26 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3041251692594274124, guid: 4700b37b8827b48acaaf2cfa135031ed, type: 3}
   m_PrefabInstance: {fileID: 1221747629}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1250352686 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4371137974204834470, guid: 2b1a215a57c0547f68408229effc682a, type: 3}
+  m_PrefabInstance: {fileID: 445044493}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1250352692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1250352686}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 094b625c0e1344d1cbfde93e5b39f72c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
+  player: {fileID: 161677731}
+  smoothSpeed: 5
+  offset: {x: 0, y: 0, z: -10}
 --- !u!1001 &1334220549
 PrefabInstance:
   m_ObjectHideFlags: 0
